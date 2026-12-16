@@ -1,0 +1,119 @@
+[
+  {
+    "case_id": "standard_labels",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT ALPHA\nMEDICATION: PARACETAMOL\nDOSAGE: 500 MG",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT ALPHA",
+      "medication": "PARACETAMOL",
+      "dosage": "500 MG"
+    }
+  },
+  {
+    "case_id": "case_and_spacing_variations",
+    "ocr_text": "patient name \t :  SYNTHETIC PATIENT BETA  \nMedication: Ibuprofen\nDOSAGE : 200 mg",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT BETA",
+      "medication": "Ibuprofen",
+      "dosage": "200 mg"
+    }
+  },
+  {
+    "case_id": "alternative_labels",
+    "ocr_text": "PATIENT: SYNTHETIC PATIENT GAMMA\nDRUG: AMOXICILLIN\nSTRENGTH: 250 MG",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT GAMMA",
+      "medication": "AMOXICILLIN",
+      "dosage": "250 MG"
+    }
+  },
+  {
+    "case_id": "missing_patient_name",
+    "ocr_text": "MEDICATION: PARACETAMOL\nDOSAGE: 500 MG",
+    "expected": {
+      "patient_name": null,
+      "medication": "PARACETAMOL",
+      "dosage": "500 MG"
+    }
+  },
+  {
+    "case_id": "missing_medication",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT DELTA\nDOSAGE: 100 MG",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT DELTA",
+      "medication": null,
+      "dosage": "100 MG"
+    }
+  },
+  {
+    "case_id": "missing_dosage",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT EPSILON\nMEDICATION: CETIRIZINE",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT EPSILON",
+      "medication": "CETIRIZINE",
+      "dosage": null
+    }
+  },
+  {
+    "case_id": "blank_dosage",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT ZETA\nMEDICATION: LORATADINE\nDOSAGE:",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT ZETA",
+      "medication": "LORATADINE",
+      "dosage": null
+    }
+  },
+  {
+    "case_id": "unrelated_text",
+    "ocr_text": "FOLLOW-UP: SYNTHETIC REVIEW\nNEXT VISIT: 2026-01-15\nPHARMACY: SAMPLE PHARMACY",
+    "expected": {
+      "patient_name": null,
+      "medication": null,
+      "dosage": null
+    }
+  },
+  {
+    "case_id": "partial_labels",
+    "ocr_text": "PATIENT NAME HISTORY: SYNTHETIC PATIENT ETA\nMEDICATIONS: NAPROXEN\nDOSAGE INFORMATION: 250 MG",
+    "expected": {
+      "patient_name": null,
+      "medication": null,
+      "dosage": null
+    }
+  },
+  {
+    "case_id": "duplicate_patient_conflicting",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT THETA\nPATIENT NAME: SYNTHETIC PATIENT IOTA\nMEDICATION: PARACETAMOL\nDOSAGE: 500 MG",
+    "expected": {
+      "patient_name": null,
+      "medication": "PARACETAMOL",
+      "dosage": "500 MG"
+    }
+  },
+  {
+    "case_id": "duplicate_medication_identical",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT KAPPA\nMEDICATION: CETIRIZINE\nMEDICATION: CETIRIZINE\nDOSAGE: 10 MG",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT KAPPA",
+      "medication": null,
+      "dosage": "10 MG"
+    }
+  },
+  {
+    "case_id": "duplicate_dosage_blank",
+    "ocr_text": "PATIENT NAME: SYNTHETIC PATIENT LAMBDA\nMEDICATION: IBUPROFEN\nDOSAGE:\nDOSAGE: 200 MG",
+    "expected": {
+      "patient_name": "SYNTHETIC PATIENT LAMBDA",
+      "medication": "IBUPROFEN",
+      "dosage": null
+    }
+  },
+  {
+    "case_id": "duplicate_patient_blank",
+    "ocr_text": "PATIENT NAME:\nPATIENT NAME: SYNTHETIC PATIENT MU\nMEDICATION: FEXOFENADINE\nDOSAGE: 120 MG",
+    "expected": {
+      "patient_name": null,
+      "medication": "FEXOFENADINE",
+      "dosage": "120 MG"
+    }
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "api_base_url": "http://127.0.0.1:8000",
+  "api_pid": 15328,
+  "api_port": 8000,
+  "endpoint": "/api/v1/prescriptions/extract",
+  "image": {
+    "bytes": 76005,
+    "content_type": "image/png",
+    "filename": "synthetic-prescription.png",
+    "sha256": "e1eaf531841552f6692f82598274b7d413b5c225d4d25b680598d904a4d01508",
+    "source": "local deterministic OpenCV/NumPy generator"
+  },
+  "levels": [
+    {
+      "503_count": 0,
+      "batch_elapsed_seconds": 19.285657599999922,
+      "concurrency_level": 1,
+      "confirmed_tesseract_timeout_count": "not observable through the current API contract",
+      "failed_requests": 0,
+      "latency_seconds": {
+        "maximum_seconds": 19.284445799999958,
+        "median_seconds": 9.642291149999892,
+        "minimum_seconds": 0.5259010999998281,
+        "nearest_rank_p95_seconds": 18.384768899999926
+      },
+      "process_monitoring": {
+        "incomplete_child_memory_note": "A sample is incomplete when a descendant exits during working-set reads.",
+        "incomplete_child_memory_samples": 3,
+        "monitoring_errors": [],
+        "sampled_peak_aggregate_child_process_working_set_bytes": 49254400,
+        "sampled_peak_api_process_working_set_bytes": 156545024,
+        "sampled_peak_concurrent_tesseract_descendants": 1,
+        "sampling_interval_seconds": 0.05,
+        "successful_process_snapshot_samples": 214,
+        "suppressed_monitoring_error_kinds": 0,
+        "working_set_note": "Sampled estimates; summed process working sets are not exact physical memory usage."
+      },
+      "status_code_distribution": {
+        "200": 20
+      },
+      "successful_requests": 20,
+      "successful_requests_per_second": 1.0370400851667139,
+      "temporary_directory_cleanup": {
+        "inspection_errors": [],
+        "is_empty": true,
+        "leftover_paths": [],
+        "unexpected_entries": [
+          "C:\\api-measurement-temp\\_avast_"
+        ]
+      },
+      "total_requests": 20,
+      "total_requests_per_second": 1.0370400851667139,
+      "transport_exceptions": {
+        "by_exception_type": {},
+        "count": 0
+      }
+    },
+    {
+      "503_count": 0,
+      "batch_elapsed_seconds": 10.051105200000165,
+      "concurrency_level": 2,
+      "confirmed_tesseract_timeout_count": "not observable through the current API contract",
+      "failed_requests": 0,
+      "latency_seconds": {
+        "maximum_seconds": 10.044471199999862,
+        "median_seconds": 5.381842199999937,
+        "minimum_seconds": 0.96327650000012,
+        "nearest_rank_p95_seconds": 9.995148299999983
+      },
+      "process_monitoring": {
+        "incomplete_child_memory_note": "A sample is incomplete when a descendant exits during working-set reads.",
+        "incomplete_child_memory_samples": 1,
+        "monitoring_errors": [],
+        "sampled_peak_aggregate_child_process_working_set_bytes": 98279424,
+        "sampled_peak_api_process_working_set_bytes": 200155136,
+        "sampled_peak_concurrent_tesseract_descendants": 2,
+        "sampling_interval_seconds": 0.05,
+        "successful_process_snapshot_samples": 110,
+        "suppressed_monitoring_error_kinds": 0,
+        "working_set_note": "Sampled estimates; summed process working sets are not exact physical memory usage."
+      },
+      "status_code_distribution": {
+        "200": 20
+      },
+      "successful_requests": 20,
+      "successful_requests_per_second": 1.9898309292394702,
+      "temporary_directory_cleanup": {
+        "inspection_errors": [],
+        "is_empty": true,
+        "leftover_paths": [],
+        "unexpected_entries": [
+          "C:\\api-measurement-temp\\_avast_"
+        ]
+      },
+      "total_requests": 20,
+      "total_requests_per_second": 1.9898309292394702,
+      "transport_exceptions": {
+        "by_exception_type": {},
+        "count": 0
+      }
+    },
+    {
+      "503_count": 0,
+      "batch_elapsed_seconds": 6.546813700000257,
+      "concurrency_level": 4,
+      "confirmed_tesseract_timeout_count": "not observable through the current API contract",
+      "failed_requests": 0,
+      "latency_seconds": {
+        "maximum_seconds": 6.538269900000159,
+        "median_seconds": 3.840998600000148,
+        "minimum_seconds": 1.3309165999999095,
+        "nearest_rank_p95_seconds": 6.532400900000084
+      },
+      "process_monitoring": {
+        "incomplete_child_memory_note": "A sample is incomplete when a descendant exits during working-set reads.",
+        "incomplete_child_memory_samples": 0,
+        "monitoring_errors": [],
+        "sampled_peak_aggregate_child_process_working_set_bytes": 197230592,
+        "sampled_peak_api_process_working_set_bytes": 288911360,
+        "sampled_peak_concurrent_tesseract_descendants": 4,
+        "sampling_interval_seconds": 0.05,
+        "successful_process_snapshot_samples": 64,
+        "suppressed_monitoring_error_kinds": 0,
+        "working_set_note": "Sampled estimates; summed process working sets are not exact physical memory usage."
+      },
+      "status_code_distribution": {
+        "200": 20
+      },
+      "successful_requests": 20,
+      "successful_requests_per_second": 3.0549212054100785,
+      "temporary_directory_cleanup": {
+        "inspection_errors": [],
+        "is_empty": true,
+        "leftover_paths": [],
+        "unexpected_entries": [
+          "C:\\api-measurement-temp\\_avast_"
+        ]
+      },
+      "total_requests": 20,
+      "total_requests_per_second": 3.0549212054100785,
+      "transport_exceptions": {
+        "by_exception_type": {},
+        "count": 0
+      }
+    },
+    {
+      "503_count": 0,
+      "batch_elapsed_seconds": 5.608337699999993,
+      "concurrency_level": 8,
+      "confirmed_tesseract_timeout_count": "not observable through the current API contract",
+      "failed_requests": 0,
+      "latency_seconds": {
+        "maximum_seconds": 5.594478299999992,
+        "median_seconds": 3.836143149999998,
+        "minimum_seconds": 2.016903399999592,
+        "nearest_rank_p95_seconds": 5.361626200000046
+      },
+      "process_monitoring": {
+        "incomplete_child_memory_note": "A sample is incomplete when a descendant exits during working-set reads.",
+        "incomplete_child_memory_samples": 0,
+        "monitoring_errors": [],
+        "sampled_peak_aggregate_child_process_working_set_bytes": 360628224,
+        "sampled_peak_api_process_working_set_bytes": 458485760,
+        "sampled_peak_concurrent_tesseract_descendants": 8,
+        "sampling_interval_seconds": 0.05,
+        "successful_process_snapshot_samples": 45,
+        "suppressed_monitoring_error_kinds": 0,
+        "working_set_note": "Sampled estimates; summed process working sets are not exact physical memory usage."
+      },
+      "status_code_distribution": {
+        "200": 20
+      },
+      "successful_requests": 20,
+      "successful_requests_per_second": 3.566119065904328,
+      "temporary_directory_cleanup": {
+        "inspection_errors": [],
+        "is_empty": true,
+        "leftover_paths": [],
+        "unexpected_entries": [
+          "C:\\api-measurement-temp\\_avast_"
+        ]
+      },
+      "total_requests": 20,
+      "total_requests_per_second": 3.566119065904328,
+      "transport_exceptions": {
+        "by_exception_type": {},
+        "count": 0
+      }
+    }
+  ],
+  "measurement_timestamp_utc": "2026-12-04T09:50:57.263167+00:00",
+  "multipart_field": "file",
+  "process_measurements_are_sampled_estimates": true,
+  "process_sampling_interval_seconds": 0.05,
+  "request_timeouts_seconds": {
+    "connect": 5.0,
+    "overall": 50.0,
+    "pool": 5.0,
+    "read": 45.0,
+    "write": 15.0
+  },
+  "requests_per_level": 20,
+  "warmup": {
+    "included_in_measurements": false,
+    "status_code": 200,
+    "temporary_directory_cleanup": {
+      "inspection_errors": [],
+      "is_empty": true,
+      "leftover_paths": [],
+      "unexpected_entries": [
+        "C:\\api-measurement-temp\\_avast_"
+      ]
+    }
+  }
+}
